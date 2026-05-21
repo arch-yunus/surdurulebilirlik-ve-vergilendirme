@@ -1,11 +1,14 @@
 # Sözlük
 
-| Terim | Açıklama |
-|-------|----------|
-| CBAM / SKDM | Sınırda Karbon Düzenleme Mekanizması |
-| CO₂e | CO₂ eşdeğeri |
-| Dışsallık | Fiyata yansımayan sosyal maliyet |
-| ETS | Emisyon ticareti |
-| Pigou vergisi | Dışsallığı içselleştiren vergi |
-| SCC | Sosyal karbon maliyeti |
-| Scope 1-3 | Doğrudan, enerji, değer zinciri emisyonları |
+| Terim | Tanım | Kaynak |
+|-------|--------|--------|
+| **CBAM / SKDM** | AB sınırında gömülü emisyon maliyeti | EU 2023/956 |
+| **CO₂e** | CO₂ eşdeğeri | IPCC / GHG Protocol |
+| **Dışsallık** | Fiyata yansımayan etki | Pigou (1920) |
+| **ETS** | Cap-and-trade | AB EU ETS |
+| **Pigou vergisi** | İçselleştirme vergisi | Pigou (1920) |
+| **SCC** | Sosyal karbon maliyeti | Stern, EPA |
+| **Scope 1–3** | Doğrudan, enerji, zincir | GHG Protocol |
+| **Greenwashing** | Yanıltıcı yeşil iddia | TerraChoice |
+
+Alıntılar: [alintilar.md](./alintilar.md)

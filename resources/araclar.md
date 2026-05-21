@@ -6,10 +6,18 @@
 python tools/karbon_hesaplayici.py
 ```
 
-## Dış kaynaklar
+> *"Measure what matters, reduce what you can, offset only what you must."*
+> — GHG Protocol yaklaşımı (ölç – azalt – telafi hiyerarşisi)
 
-- GHG Protocol Calculation Tools
-- EPA GHG Equivalencies Calculator
-- OpenLCA (yaşam döngüsü)
+## Dış platformlar
 
-Resmi raporlama için güncel ulusal emisyon faktörleri kullanın.
+| Araç | Kullanım |
+|------|----------|
+| [GHG Protocol Tools](https://ghgprotocol.org/calculation-tools) | Kurumsal envanter |
+| [EPA Equivalencies](https://www.epa.gov/energy/greenhouse-gas-equivalencies-calculator) | Eğitim |
+| [OpenLCA](https://www.openlca.org/) | LCA |
+| [Climate TRACE](https://climatetrace.org/) | Açık emisyon verisi |
+
+CBAM: AB **Transitional Registry** (ithalatçı raporlama).
+
+İlgili: [raporlar.md](./raporlar.md) · [alintilar.md](./alintilar.md)

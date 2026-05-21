@@ -1,148 +1,103 @@
 # 🌍 Sürdürülebilirlik Okuryazarlığı ve Çevre Vergileri
 
-Bu depo, **sürdürülebilirlik okuryazarlığını** artırmak ve çevreye zarar veren ürün/hizmetler üzerinden alınan **ekolojik vergiler** (eco-tax, karbon vergisi, Pigou vergisi, emisyon ticareti vb.) hakkında açık kaynaklı bir **bilgi ve araştırma merkezi** oluşturmak amacıyla kurulmuştur.
+Bu depo, **sürdürülebilirlik okuryazarlığını** artırmak ve çevreye zarar veren ürün/hizmetler üzerinden alınan **ekolojik vergiler** (eco-tax, karbon vergisi, Pigou vergisi, emisyon ticareti vb.) hakkında açık kaynaklı bir **bilgi ve araştırma merkezi**dir.
 
-> Piyasa fiyatı çoğu zaman doğanın faturasını göstermez. Bu proje, o faturanın nasıl görünür hale getirildiğini anlatır.
+---
+
+## Öne çıkan alıntılar
+
+> *"Climate change is the greatest and widest-ranging market failure ever seen."*
+> — **Nicholas Stern**, *The Stern Review* (2006)
+
+> *"A well-designed carbon price is an indispensable tool for achieving the Paris temperature goals."*
+> — **Stiglitz & Stern**, *High-Level Commission on Carbon Prices* (2017)
+
+> *"Deep, rapid, and sustained reductions in greenhouse gas emissions would lead to a discernible slowdown in global warming within around two decades."*
+> — **IPCC AR6 Synthesis Report** (2023)
+
+**Tüm alıntı koleksiyonu:** [resources/alintilar.md](resources/alintilar.md) · **Kaynakça:** [resources/kaynakca.md](resources/kaynakca.md)
 
 ---
 
 ## 🎯 Vizyon ve amaç
 
-Günümüzde üretilen pek çok ürünün etiketi, doğaya verdiği zararı (**negatif dışsallık**) yansıtmaz. Sonuç: fazla üretim, fazla tüketim ve iklim–çevre riskinin topluma yüklenmesi.
+Günümüzde pek çok ürünün pazar fiyatı, doğaya verdiği zararı (**negatif dışsallık**) yansıtmaz. Bu depo:
 
-Bu depo şunları hedefler:
-
-- Çevresel maliyetlerin ekonomik sistemlere **nasıl entegre edildiğini** açıklamak
-- **Karbon vergisi**, **AB Emisyon Ticaret Sistemi (ETS)** ve **Sınırda Karbon Düzenleme Mekanizması (CBAM / SKDM)** gibi politikaları erişilebilir dilde dokümante etmek
-- Bireylerin, öğrencilerin, KOBİ’lerin ve politika meraklılarının **sürdürülebilirlik okuryazarlığını** güçlendirmek
-- Yeşil iddialar ile **ölçülebilir gerçeklik** arasındaki farkı (greenwashing) görünür kılmak
+- Çevresel maliyetlerin ekonomiye **entegrasyonunu** açıklar
+- **Karbon vergisi**, **EU ETS** ve **CBAM (SKDM)** politikalarını belgeler
+- **Yeşil yıkama** ile ölçülebilir sürdürülebilirlik arasındaki farkı netleştirir
+- Öğrenci, KOBİ, ihracatçı ve politika meraklısına **alıntılı rehberler** sunar
 
 ---
 
 ## 📚 Temel kavramlar
 
-| Kavram | Kısa açıklama | Rehber |
-|--------|---------------|--------|
-| **Negatif dışsallık** | Fiyata yansımayan çevresel ve sosyal maliyetler | [docs/negatif-dissallik.md](docs/negatif-dissallik.md) |
-| **Pigou vergisi** | Dışsallığı içselleştiren birim vergi | [docs/pigou-vergisi.md](docs/pigou-vergisi.md) |
-| **Karbon vergisi** | Ton CO₂e başına fiyat sinyali | [docs/karbon-vergisi-ve-cbam.md](docs/karbon-vergisi-ve-cbam.md) |
-| **CBAM (SKDM)** | AB sınırında gömülü emisyon maliyeti | [docs/karbon-vergisi-ve-cbam.md](docs/karbon-vergisi-ve-cbam.md) |
-| **Yeşil yıkama** | Yanıltıcı sürdürülebilirlik iletişimi | [docs/yesil-yikama.md](docs/yesil-yikama.md) |
+| Kavram | Rehber |
+|--------|--------|
+| Negatif dışsallık | [docs/negatif-dissallik.md](docs/negatif-dissallik.md) |
+| Pigou vergisi | [docs/pigou-vergisi.md](docs/pigou-vergisi.md) |
+| Karbon vergisi & CBAM | [docs/karbon-vergisi-ve-cbam.md](docs/karbon-vergisi-ve-cbam.md) |
+| Yeşil yıkama | [docs/yesil-yikama.md](docs/yesil-yikama.md) |
+| Uluslararası politikalar | [docs/uluslararasi-politikalar.md](docs/uluslararasi-politikalar.md) |
+| Mevzuat (TR / AB) | [docs/mevzuat-notlari.md](docs/mevzuat-notlari.md) |
 
-**Önerilen okuma sırası:** negatif dışsallık → Pigou vergisi → karbon vergisi & CBAM → [uluslararası politikalar](docs/uluslararasi-politikalar.md) → [mevzuat notları](docs/mevzuat-notlari.md) → yeşil yıkama.
+**Okuma sırası:** negatif dışsallık → Pigou → karbon & CBAM → politikalar → mevzuat → yeşil yıkama.
 
-Tüm rehber indeksi: **[docs/README.md](docs/README.md)**
+**İndeks:** [docs/README.md](docs/README.md)
 
 ---
 
 ## 📂 Depo yapısı
 
 ```
-surdurulebilirlik-ve-vergilendirme/
-├── docs/                          # Kavram rehberleri ve politika notları
-│   ├── README.md
-│   ├── negatif-dissallik.md
-│   ├── pigou-vergisi.md
-│   ├── karbon-vergisi-ve-cbam.md
-│   ├── yesil-yikama.md
-│   ├── uluslararasi-politikalar.md
-│   └── mevzuat-notlari.md
-├── resources/                     # Okuma listeleri ve dış bağlantılar
-│   ├── README.md
+├── docs/              # Alıntılı kavram rehberleri
+├── resources/
+│   ├── alintilar.md   # Merkezi alıntı koleksiyonu
+│   ├── kaynakca.md    # Akademik kaynakça
 │   ├── makaleler.md
-│   ├── raporlar.md
-│   ├── araclar.md
-│   └── sozluk.md
+│   └── raporlar.md
 ├── tools/
-│   └── karbon_hesaplayici.py      # Eğitim amaçlı CLI hesaplayıcı
+│   └── karbon_hesaplayici.py
 ├── CONTRIBUTING.md
-├── LICENSE                        # CC BY 4.0
-└── README.md
+└── LICENSE            # CC BY 4.0
 ```
 
 ---
 
 ## 🛠️ Hızlı başlangıç
 
-### 1. Rehberleri okuyun
-
-Yeni başlayanlar için en kısa yol:
-
-1. [Negatif dışsallık](docs/negatif-dissallik.md) — neden piyasa fiyatı yetersiz kalır?
-2. [Pigou vergisi](docs/pigou-vergisi.md) — devlet müdahalesinin ekonomik mantığı
-3. [Karbon vergisi ve CBAM](docs/karbon-vergisi-ve-cbam.md) — güncel politika araçları
-
-### 2. Karbon hesaplayıcıyı deneyin
-
-Repoda basit bir komut satırı aracı vardır (resmi GHG raporlaması **yerine geçmez**):
-
 ```bash
 python tools/karbon_hesaplayici.py
 ```
 
-Elektrik (kWh), doğalgaz (m³), benzin/dizel (litre) ve uçuş (km) için yaklaşık **kg CO₂e** tahmini üretir. Kurumsal envanter için [GHG Protocol](https://ghgprotocol.org/) ve güncel ulusal emisyon faktörlerini kullanın.
-
-### 3. Kaynaklara göz atın
-
-- Makale ve kitaplar: [resources/makaleler.md](resources/makaleler.md)
-- IPCC, OECD, Dünya Bankası: [resources/raporlar.md](resources/raporlar.md)
-- Harici araçlar: [resources/araclar.md](resources/araclar.md)
-- Terimler: [resources/sozluk.md](resources/sozluk.md)
+Eğitim amaçlıdır; resmi raporlama için [GHG Protocol](https://ghgprotocol.org/) kullanın.
 
 ---
 
-## 👥 Kimler için?
+## 🌐 Politika bağlantıları
 
-| Kitle | Nasıl kullanır? |
-|-------|------------------|
-| **Öğrenci / araştırmacı** | Kavram rehberleri + makale listesi |
-| **İhracatçı firma** | CBAM, gömülü emisyon, mevzuat notları |
-| **Politika meraklısı** | Pigou vergisi, karbon fiyatlandırması karşılaştırmaları |
-| **Tüketici** | Yeşil yıkama rehberi, hesaplayıcı ile farkındalık |
-| **Geliştirici** | `tools/` altına hesaplama veya veri katmanı ekleyebilir |
-
----
-
-## 🌐 Güncel politika bağlantıları
-
-| Kaynak | Açıklama |
-|--------|----------|
-| [EU CBAM](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en) | Sınırda karbon düzenlemesi |
-| [EU ETS](https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets_en) | AB emisyon ticareti |
-| [World Bank — Carbon Pricing](https://carbonpricingdashboard.worldbank.org/) | Küresel karbon fiyatları |
-| [IPCC](https://www.ipcc.ch/) | İklim bilimi raporları |
-| [GHG Protocol](https://ghgprotocol.org/) | Kurumsal raporlama standardı |
+| Kaynak | URL |
+|--------|-----|
+| EU CBAM | https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en |
+| EU ETS | https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets_en |
+| Carbon Pricing Dashboard | https://carbonpricingdashboard.worldbank.org/ |
+| IPCC | https://www.ipcc.ch/ |
 
 ---
 
-## 🚀 Katkıda bulunma
+## 🚀 Katkı
 
-Bu bir **açık kaynak** bilgi deposudur. Ekolojik ekonomi, sürdürülebilirlik, vergi hukuku veya iklim verisi alanındaki katkılar değerlidir.
+1. Fork → `git checkout -b feature/konu`
+2. `docs/` veya `resources/` — **alıntı + kaynakça** ekleyin
+3. Pull Request
 
-1. Repoyu **fork** edin
-2. Branch: `git checkout -b feature/konu-adi`
-3. `docs/`, `resources/` veya `tools/` altında değişiklik yapın
-4. Commit: `git commit --trailer "Co-authored-by: Cursor <cursoragent@cursor.com>" -m "Add: kısa açıklama"`
-5. **Pull Request** açın
-
-Kurallar ve öneriler: **[CONTRIBUTING.md](CONTRIBUTING.md)**
+[CONTRIBUTING.md](CONTRIBUTING.md)
 
 ---
 
 ## 📜 Lisans
 
-Depodaki metin içerikleri **[CC BY 4.0](LICENSE)** ile lisanslanmıştır. Kullanırken atıf göstermeniz yeterlidir.
-
----
-
-## 🗺️ Yol haritası (planlanan)
-
-- [ ] CBAM uyum kontrol listesi (Markdown / CSV şablon)
-- [ ] Türkçe–İngilizce paralel dokümantasyon
-- [ ] GitHub Pages ile statik site
-- [ ] Güncel karbon fiyat tablosu (yıllık bakım)
-
-Öneriniz varsa [issue](https://github.com/arch-yunus/surdurulebilirlik-ve-vergilendirme/issues) açabilirsiniz.
+Metinler [CC BY 4.0](LICENSE) — atıf ile özgürce paylaşılabilir.
 
 ---
 
