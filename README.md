@@ -102,3 +102,7 @@ Metinler [CC BY 4.0](LICENSE) — atıf ile özgürce paylaşılabilir.
 ---
 
 *Gelecek, sürdürülebilir sistemler inşa edebilenlerin olacaktır.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
